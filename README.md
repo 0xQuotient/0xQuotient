@@ -1,6 +1,6 @@
 # Derrick L. Jr
 
-I build tools. Psychology B.S. major with focus in web, networks, and cryptocurrency. Human Computer Symbiosis, Technical Hacking, & Cognitive Psychology are interesting 
+I build tools. Psychology B.S. major working towards cybersecurity. Web, Networks, & Crypto are my tech side, Humans & Adversaries are my cyber intelligence side. Human Computer Symbiosis, Technical Hacking, & Cognitive Psychology are interesting 
 
 ## Website
 
