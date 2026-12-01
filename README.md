@@ -10,7 +10,7 @@ Contains more information and links relevant to me
 ## Projects
 
 - [Hellhound](https://github.com/0xQuotient/Hellhound): Social Engineering Meta Analysis Tool - Uncover Patterns & Gain Insight
-- [Pond](https://github.com/0xQuotient/Pond): Social Engineering CTF Platform; HackTheBox inspired Training Range
+- [Pond](https://github.com/0xQuotient/Pond): Social Engineering CTF Platform; HackTheBox inspired Training Range Against AI Target
 - [WhoHacker](https://github.com/0xQuotient/WhoHacker): Offensive Security Tag Assessment - Simplify Your Specialty
   
 ## Writing
